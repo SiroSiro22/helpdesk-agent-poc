@@ -1,0 +1,56 @@
+[
+  {
+    "sku": "KB-K2PRO",
+    "product_name": "Bàn phím cơ Keychron K2 Pro",
+    "category": "Bàn phím",
+    "price_vnd": 2490000,
+    "stock_qty": 14,
+    "warehouse": "Kho TP.HCM (Quận 5)",
+    "status": "in_stock"
+  },
+  {
+    "sku": "MS-MX3S",
+    "product_name": "Chuột không dây Logitech MX Master 3S",
+    "category": "Chuột",
+    "price_vnd": 2290000,
+    "stock_qty": 3,
+    "warehouse": "Kho TP.HCM (Quận 5)",
+    "status": "low_stock"
+  },
+  {
+    "sku": "HP-XM5",
+    "product_name": "Tai nghe chống ồn Sony WH-1000XM5",
+    "category": "Tai nghe",
+    "price_vnd": 7490000,
+    "stock_qty": 0,
+    "warehouse": "Kho TP.HCM (Quận 5)",
+    "status": "out_of_stock"
+  },
+  {
+    "sku": "MN-U2723QE",
+    "product_name": "Màn hình Dell UltraSharp U2723QE 27 inch 4K",
+    "category": "Màn hình",
+    "price_vnd": 12900000,
+    "stock_qty": 6,
+    "warehouse": "Kho TP.HCM (Thủ Đức)",
+    "status": "in_stock"
+  },
+  {
+    "sku": "SSD-990PRO-1T",
+    "product_name": "Ổ cứng SSD Samsung 990 PRO 1TB NVMe",
+    "category": "Lưu trữ",
+    "price_vnd": 2650000,
+    "stock_qty": 22,
+    "warehouse": "Kho Hà Nội (Thanh Xuân)",
+    "status": "in_stock"
+  },
+  {
+    "sku": "HUB-ANKER7",
+    "product_name": "Hub USB-C Anker 7-in-1 PowerExpand",
+    "category": "Phụ kiện",
+    "price_vnd": 890000,
+    "stock_qty": 35,
+    "warehouse": "Kho TP.HCM (Quận 5)",
+    "status": "in_stock"
+  }
+]

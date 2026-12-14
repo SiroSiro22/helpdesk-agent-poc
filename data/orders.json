@@ -1,0 +1,108 @@
+[
+  {
+    "order_id": "DH-2026-001",
+    "customer_name": "Nguyễn Văn Hùng",
+    "phone": "0901234567",
+    "status": "in_transit",
+    "status_label": "Đang giao hàng",
+    "items": [
+      {
+        "sku": "KB-K2PRO",
+        "product_name": "Bàn phím cơ Keychron K2 Pro",
+        "quantity": 1,
+        "unit_price_vnd": 2490000
+      },
+      {
+        "sku": "MS-MX3S",
+        "product_name": "Chuột không dây Logitech MX Master 3S",
+        "quantity": 1,
+        "unit_price_vnd": 2290000
+      }
+    ],
+    "total_vnd": 4780000,
+    "created_at": "2026-12-12",
+    "estimated_delivery": "2026-12-16",
+    "tracking_code": "GHN-8849201",
+    "shipping_address": "227 Nguyễn Văn Cừ, Quận 5, TP.HCM"
+  },
+  {
+    "order_id": "DH-2026-002",
+    "customer_name": "Trần Quốc Bảo",
+    "phone": "0912345678",
+    "status": "delivered",
+    "status_label": "Đã giao thành công",
+    "items": [
+      {
+        "sku": "HP-XM5",
+        "product_name": "Tai nghe chống ồn Sony WH-1000XM5",
+        "quantity": 1,
+        "unit_price_vnd": 7490000
+      }
+    ],
+    "total_vnd": 7490000,
+    "created_at": "2026-12-05",
+    "estimated_delivery": "2026-12-08",
+    "tracking_code": "GHTK-5521044",
+    "shipping_address": "145 Lê Lợi, Quận 1, TP.HCM"
+  },
+  {
+    "order_id": "DH-2026-003",
+    "customer_name": "Lê Thảo Vy",
+    "phone": "0987654321",
+    "status": "pending",
+    "status_label": "Chờ xác nhận",
+    "items": [
+      {
+        "sku": "MN-U2723QE",
+        "product_name": "Màn hình Dell UltraSharp U2723QE 27 inch 4K",
+        "quantity": 1,
+        "unit_price_vnd": 12900000
+      }
+    ],
+    "total_vnd": 12900000,
+    "created_at": "2026-12-14",
+    "estimated_delivery": "2026-12-18",
+    "tracking_code": null,
+    "shipping_address": "88 Võ Văn Ngân, TP. Thủ Đức, TP.HCM"
+  },
+  {
+    "order_id": "DH-2026-004",
+    "customer_name": "Nguyễn Văn Hùng",
+    "phone": "0901234567",
+    "status": "cancelled",
+    "status_label": "Đã huỷ",
+    "items": [
+      {
+        "sku": "SSD-990PRO-1T",
+        "product_name": "Ổ cứng SSD Samsung 990 PRO 1TB NVMe",
+        "quantity": 1,
+        "unit_price_vnd": 2650000
+      }
+    ],
+    "total_vnd": 2650000,
+    "created_at": "2026-12-01",
+    "estimated_delivery": null,
+    "tracking_code": null,
+    "shipping_address": "227 Nguyễn Văn Cừ, Quận 5, TP.HCM"
+  },
+  {
+    "order_id": "DH-2026-005",
+    "customer_name": "Phạm Hoàng Nam",
+    "phone": "0934567890",
+    "status": "processing",
+    "status_label": "Đang đóng gói tại kho",
+    "items": [
+      {
+        "sku": "HUB-ANKER7",
+        "product_name": "Hub USB-C Anker 7-in-1 PowerExpand",
+        "quantity": 2,
+        "unit_price_vnd": 890000
+      }
+    ],
+    "total_vnd": 1780000,
+    "created_at": "2026-12-14",
+    "estimated_delivery": "2026-12-17",
+    "tracking_code": "VTP-3390128",
+    "shipping_address": "12 Nguyễn Trãi, Thanh Xuân, Hà Nội"
+  }
+]
