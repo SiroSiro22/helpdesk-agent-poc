@@ -1,0 +1,78 @@
+Lab Buoi 1 - Helpdesk Agent (SiroTech)
+Run time: 2026-12-15 05:48:57 | Model: Qwen-27B
+
+=== Sample 1 ===
+Query: Kiểm tra giúp mình đơn hàng DH-2026-001 hiện đang ở trạng thái nào, mã vận đơn là gì và dự kiến khi nào giao tới?
+Intent: {"intent":"order_lookup","order_id":"DH-2026-001","phone":null,"product_query":null,"confidence":1.0}
+Trace:
+  step 1: lookup_order({"order_id": "DH-2026-001"}) -> Tìm thấy 1 đơn hàng.
+  step 2: final_answer (finish_reason=stop)
+Stats: stop_reason=completed, steps=2, tool_calls=1, tokens=1835
+Answer:
+Đơn hàng **DH-2026-001** của anh Nguyễn Văn Hùng (0901234567):
+
+- **Trạng thái:** Đang giao hàng (in_transit)
+- **Mã vận đơn:** GHN-8849201
+- **Dự kiến giao:** 16/12/2026
+- **Địa chỉ giao:** 227 Nguyễn Văn Cừ, Quận 5, TP.HCM
+
+Nội dung đơn:
+1. Bàn phím cơ Keychron K2 Pro x1 – 2.490.000đ
+2. Chuột không dây Logitech MX Master 3S x1 – 2.290.000đ
+
+**Tổng cộng:** 4.780.000đ
+
+Anh/chị cần hỗ trợ thêm gì không?
+
+=== Sample 2 ===
+Query: Shop cho mình hỏi bàn phím cơ Keychron K2 Pro và tai nghe Sony WH-1000XM5 hiện còn hàng không, giá bao nhiêu?
+Intent: {"intent":"inventory_check","order_id":null,"phone":null,"product_query":"bàn phím cơ Keychron K2 Pro, tai nghe Sony WH-1000XM5","confidence":0.98}
+Trace:
+  step 1: lookup_inventory({"query": "bàn phím cơ Keychron K2 Pro"}) -> Tìm thấy 1 sản phẩm.
+  step 1: lookup_inventory({"query": "tai nghe Sony WH-1000XM5"}) -> Tìm thấy 1 sản phẩm.
+  step 2: final_answer (finish_reason=stop)
+Stats: stop_reason=completed, steps=2, tool_calls=2, tokens=1858
+Answer:
+Dạ, bên em đã kiểm tra tồn kho 2 sản phẩm như sau:
+
+1. **Bàn phím cơ Keychron K2 Pro** (SKU: KB-K2PRO)
+   - Giá: 2.490.000đ
+   - Tồn kho: 14 cái (Kho TP.HCM, Quận 5) — **Còn hàng**
+
+2. **Tai nghe chống ồn Sony WH-1000XM5** (SKU: HP-XM5)
+   - Giá: 7.490.000đ
+   - Tồn kho: 0 — **Hết hàng**
+
+Nếu anh/chị quan tâm, em có thể hỗ trợ đặt bàn phím Keychron K2 Pro ngay, hoặc tư vấn thêm về thời gian nhập lại Sony WH-1000XM5 ạ.
+
+=== Sample 3 ===
+Query: Tra giúp mình các đơn hàng đặt bằng số điện thoại 0901234567, đồng thời kiểm tra chuột Logitech MX Master 3S còn hàng trong kho không?
+Intent: {"intent":"order_lookup","order_id":null,"phone":"0901234567","product_query":"Logitech MX Master 3S","confidence":0.95}
+Trace:
+  step 1: lookup_order({"phone": "0901234567"}) -> Tìm thấy 2 đơn hàng.
+  step 1: lookup_inventory({"query": "Logitech MX Master 3S"}) -> Tìm thấy 1 sản phẩm.
+  step 2: final_answer (finish_reason=stop)
+Stats: stop_reason=completed, steps=2, tool_calls=2, tokens=2355
+Answer:
+Dưới đây là kết quả tra cứu:
+
+**Đơn hàng của số điện thoại 0901234567 (Nguyễn Văn Hùng):**
+
+1. **DH-2026-001** — Đang giao hàng
+   - Bàn phím cơ Keychron K2 Pro x1: 2.490.000đ
+   - Chuột không dây Logitech MX Master 3S x1: 2.290.000đ
+   - Tổng: 4.780.000đ
+   - Ngày đặt: 12/12/2026 — Dự kiến giao: 16/12/2026
+   - Mã vận đơn: GHN-8849201
+   - Địa chỉ: 227 Nguyễn Văn Cừ, Quận 5, TP.HCM
+
+2. **DH-2026-004** — Đã huỷ
+   - Ổ cứng SSD Samsung 990 PRO 1TB NVMe x1: 2.650.000đ
+   - Ngày đặt: 01/12/2026
+
+**Tồn kho Chuột Logitech MX Master 3S:**
+- Còn hàng: 3 chiếc (tồn kho thấp)
+- Giá: 2.290.000đ
+- Kho: TP.HCM (Quận 5)
+
+Sản phẩm còn hàng nhưng số lượng ít, nếu có nhu cầu mua thêm bạn nên đặt sớm nhé.
