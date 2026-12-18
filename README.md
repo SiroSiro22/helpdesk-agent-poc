@@ -26,4 +26,6 @@ cp .env.example .env
 
 pytest
 python run_samples.py
+python main.py --trace
+python main.py "Kiểm tra giúp mình đơn DH-2026-001" --trace
 ```
